@@ -1,0 +1,2 @@
+# EDURIOM
+technology rules
